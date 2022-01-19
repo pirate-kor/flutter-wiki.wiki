@@ -20,19 +20,10 @@
 😲 최근에 'Flutter Engage'를 접하면서 정말 대단하다는 생각이 들었음 
   (이어지는, Toyota에서 flutter를 고려해서 만들고 있다는 내용도 역시..Wow)
 ```
-- 참고. [Flutter Engage 영상 - Youtube](https://www.youtube.com/watch?v=yll3SNXvQCw)
+[Flutter Engage 영상 - Youtube](https://www.youtube.com/watch?v=yll3SNXvQCw)
 [![Flutter engage](https://github.com/pirate-kor/flutter-wiki/blob/main/images/flutter_engage.png)](https://www.youtube.com/watch?v=yll3SNXvQCw)
 
 
-
-
-
-
-
-
-
-
-
-## 참고.
-- [Flutter 홈페이지 (ko)](https://flutter-ko.dev/)
-- [나무위키 - Flutter](https://namu.wiki/w/Flutter(%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC))
+* 참고.
+  * [Flutter 홈페이지 (ko)](https://flutter-ko.dev/)
+  * [나무위키 - Flutter](https://namu.wiki/w/Flutter(%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC))
