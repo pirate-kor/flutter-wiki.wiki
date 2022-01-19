@@ -18,7 +18,7 @@
    - 릴리즈 빌드 : flutter build web
 
 😲 최근에 'Flutter Engage'를 접하면서 정말 대단하다는 생각이 들었음 
-  (이어지는, Toyota에서 flutter를 고려해서 만들고 있다는 내용도 역시..Wow)
+  (이어지는, Toyota에서도 flutter를 사용한다는 내용도..Wow)
 ```
 [Flutter Engage 영상 - Youtube](https://www.youtube.com/watch?v=yll3SNXvQCw)
 [![Flutter engage](https://github.com/pirate-kor/flutter-wiki/blob/main/images/flutter_engage.png)](https://www.youtube.com/watch?v=yll3SNXvQCw)
